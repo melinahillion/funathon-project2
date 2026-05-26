@@ -16,6 +16,14 @@ execute:
 
 Given a short text description of a business activity — such as *"I sell croissants and pains au chocolat"* — the goal is to automatically assign the correct **NACE 2.1 activity code** from hundreds of possible categories. This is a **supervised multiclass classification** problem.
 
+::: {.callout-note appearance="simple" collapse="false"}
+## What is a NACE code?
+NACE (*Nomenclature of Economic Activities*) is the European standard classification of business
+activities. Each code (e.g. `47.11`, `62.01`) uniquely identifies a type of economic activity.
+Automatically assigning the correct code to a free-text description is a real-world challenge for
+business registers and statistical agencies.
+:::
+
 ## Supervised learning or RAG?
 
 Two main approaches exist for this task:
